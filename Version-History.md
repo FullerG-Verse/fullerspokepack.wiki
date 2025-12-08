@@ -1,1 +1,1 @@
-[[5.0]]
+- [[5.0]] AKA The Well Rounded Course! Update - Released 12/8/2025
