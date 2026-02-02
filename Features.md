@@ -1,6 +1,6 @@
 \*Marked Features have been modified and their changes can be found elsewhere on the wiki.
 
-**Cobblemon 1.7.1**
+**Cobblemon 1.7.2**
 
 **Trainer Battle System** ([RCT](https://modrinth.com/mod/lRwTUnD7))\*
 
@@ -15,7 +15,7 @@
 **[TM, Tutor, & Egg Moves](https://modrinth.com/mod/HU6mkUZs)**
 
 **Minecraft Feature Backporting**
-* [Craftable](https://modrinth.com/mod/bundle-recipe) and [Dyable](https://modrinth.com/mod/TfSq0uCz) Bundles
+* Craftable and Dyable [Bundles](https://modrinth.com/mod/bundle-backportish)
 * [Spring to Life Update](https://modrinth.com/mod/perfect-parity-1-21-5)
 * [Pale Gardens](https://modrinth.com/mod/perfect-parity-the-garden-awakens-edition)
 
@@ -53,6 +53,7 @@
 * [Gravestones](https://modrinth.com/mod/yn9u3ypm)
 * [Veinminer](https://modrinth.com/mod/OhduvhIc) [Enchant](https://modrinth.com/mod/4sP0LXxp)
 * [Villagers always convert to Zombies](https://modrinth.com/mod/gtsvJo80)
+* [Trade Cycling](https://modrinth.com/mod/qpPoAL6m)
 * [Repeatable Trial Vaults](https://modrinth.com/mod/5RO5CdUY)
 * [Easy Anvils](https://modrinth.com/mod/easy-anvils)
 * [Easy Enchanting Tables](https://modrinth.com/mod/easy-magic)
@@ -96,7 +97,7 @@
 	* [Double Doors](https://modrinth.com/mod/JrvR9OHr) open as one
 	* [Scaffolding Drops Nearby](https://modrinth.com/mod/uO522mgw)
 	* [Stack Refill](https://modrinth.com/mod/mQWkB9ON)
-	* [Starter Kit](https://modrinth.com/mod/6L3ydNi8) (Poke Ball (x5), Bundle, Knowlogy Book, & Trainer Card)
+	* [Starter Kit](https://modrinth.com/mod/6L3ydNi8) (Poke Ball (x5), Bundle, & Trainer Card)
 	* [Village Spawn Point](https://modrinth.com/mod/KplTt9Ku)
 	* [Book & Quill Formatting](https://modrinth.com/mod/yXAvIk0x)
 	* [No recipe conflicts](https://modrinth.com/mod/tagwiZkJ)
@@ -140,7 +141,6 @@
 | [CloudMons](https://modrinth.com/datapack/cloudmons)                                          |     ✓     |       ✓        |
 | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)                  |     ✓     |       ✓        |
 | [TDmon](https://modrinth.com/datapack/tdmon)                                                  |     ✓     |       ✓        |
-| [Swirlix & Slurpuff](https://modrinth.com/datapack/cobblemon-swirlix-and-slurpuff)            |     ✓     |       ✓        |
 | [Pigeons Poke Pack](https://modrinth.com/datapack/pigeons-poke-pack)                          |     ✓     |       ✓        |
 | [Wavimons](https://modrinth.com/datapack/wavimons-(cobblemon))                                |     ✓     |       ✓        |
 | [OdysseyMons](https://modrinth.com/resourcepack/odysseymons)                                  |     ✓     |       ✓        |
