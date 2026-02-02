@@ -1,6 +1,6 @@
 Only missing 13 Pokemon!
 
-All pokemon addons have been forked to remove redundancies and to disable Mythics and Legendaries. Mythics & Legendaries will be added in the next non bugfix version however. Spawn conditions can be found on each packs source page, and any modifications to spawn conditions have been listed below. Modifications replace original spawning conditions.
+All pokemon addons have been forked to remove redundancies and to disable Mythics and Legendaries. Mythics & Legendaries will be added in the next non bugfix version. Spawn conditions can be found on each packs source page, and any modifications to spawn conditions have been listed below. Modifications replace original spawning conditions.
 
 | Pokemon             | Pack Source                                                                        | Modifications                                               |
 | ------------------- | ---------------------------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -29,14 +29,11 @@ All pokemon addons have been forked to remove redundancies and to disable Mythic
 | Lycanrock           | [Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown)                  |                                                             |
 | Minior              | [Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown)                  |                                                             |
 | Delcatty            | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
-| Litleo              | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
-| Pyroar              | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
 | Skitty              | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
 | Skuntank            | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
 | Stunky              | [CobbleCats](https://modrinth.com/datapack/cobble-cats)                            |                                                             |
 | Appletun            | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Applin              | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
-| Aromatisse          | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Blipbug             | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Carkol              | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Coalossal           | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
@@ -54,7 +51,6 @@ All pokemon addons have been forked to remove redundancies and to disable Mythic
 | Pancham             | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Pangoro             | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Rolycoly            | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
-| Spritzee            | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Swalot              | [MundialMons](https://modrinth.com/datapack/mundialmons)                           |                                                             |
 | Buzzwole            | [MysticMons](https://modrinth.com/datapack/mysticmons)                             | ultra-rare, weight 1, level 55-70, The End                  |
 | Pheromosa           | [MysticMons](https://modrinth.com/datapack/mysticmons)                             | ultra-rare, weight 1, level 55-65, The End                  |
@@ -83,13 +79,9 @@ All pokemon addons have been forked to remove redundancies and to disable Mythic
 | Kingambit           | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)       | rare, weight 1, level 25-35, Plateau, Mountain              |
 | Darmanitan Galarian | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)       |                                                             |
 | Darumaka Galarian   | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)       |                                                             |
-| Sawk                | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)       |                                                             |
-| Throh               | [Hydro Reanimodel Pack](https://modrinth.com/datapack/hydro-reanimodel-pack)       |                                                             |
 | Tympole             | [TDmon](https://modrinth.com/datapack/tdmon)                                       | common, weight 1.8, level 1-21, Swamp                       |
 | Palpitoad           | [TDmon](https://modrinth.com/datapack/tdmon)                                       | common, weight 0.2, level 20-43, Swamp                      |
 | Seismitoad          | [TDmon](https://modrinth.com/datapack/tdmon)                                       | uncommon, weight 0.2, level 25-45, Swamp                    |
-| Swirlix             | [Swirlix & Slurpuff](https://modrinth.com/datapack/cobblemon-swirlix-and-slurpuff) |                                                             |
-| Slurpuff            | [Swirlix & Slurpuff](https://modrinth.com/datapack/cobblemon-swirlix-and-slurpuff) |                                                             |
 | Froslass            | [Pigeons Poke Pack](https://modrinth.com/datapack/pigeons-poke-pack)               |                                                             |
 | Indeedee            | [Wavimons](https://modrinth.com/datapack/wavimons-(cobblemon))                     |                                                             |
 | Greavard            | [OdysseyMons](https://modrinth.com/resourcepack/odysseymons)                       |                                                             |
