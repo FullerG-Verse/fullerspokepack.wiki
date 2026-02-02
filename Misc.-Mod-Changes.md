@@ -10,6 +10,12 @@
 	https://modrinth.com/mod/rctmod
 * Freeroam/No Level Cap is available from the *Trainer Association* by default for those who want to opt out of the level cap.
 * Default Series is BDSP
+* Trainer Spawning requires Trainer Card in inventory
+* Level Cap is the level of the highest leveled pokemon in the next required trainers party + 5.
+* Trainers despawn after 3000 ticks of not having a line of sight with a player.
+* Duplicate trainers will not spawn within a 300 radius of the original trainer.
+* Initial level cap is 20.
+* Trainer battles automatically trigger after 40 ticks of eye contact.
 # Cobblemon Unchained
 	https://modrinth.com/mod/cobblemon-unchained
 Other than the changes made to [[Shiny Chaining]], there are no changes to Cobblemon Unchained. However, I cannot find documentation on the modpage for the Perfect IV and Hidden ability streaks, and have documented them below. Work with Poke Snacks, Fishing, and Fossils.
@@ -22,11 +28,11 @@ Pokemon can spawn with a number of perfect IV's dependent on how many of that sa
 | 10            | 2.0               |
 | 20            | 3.0               |
 | 30            | 4.0               |
-## Hidden Abilities
-Pokemon can spawn with its Hidden Ability if 99 of the same Pokemon are KO'd consecutively. Catching a Pokemon with its Hidden Ability will reset this streak.
+
 # Size Variation
 	https://modrinth.com/mod/cobblemon-size-variations
 * Size Variation has a bias towards average size rather than true random towards every possible size.
+* Size names in Pokemon Summary uses gen9 naming scheme.
 * Minimum Size is .6
 * Maximum Size is 1.25
 	* Notably, Alpha pokemon are 2.0
